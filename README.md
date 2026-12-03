@@ -40,7 +40,7 @@ Previously Operations Analyst at **Mphasis** (2021–22). MS Computer Science, *
 
 ## 🚀 Featured projects
 
-All three run on real, public data and compare against simple baselines.
+The first three run on real, public data and compare against simple baselines.
 
 | Project | What it does | Result |
 |---|---|---|
@@ -48,6 +48,23 @@ All three run on real, public data and compare against simple baselines.
 | [Inventory & Safety Stock Optimization](https://github.com/Rohithyadav18/inventory-optimization) | Weekly replenishment simulated on 39 weeks of real demand: weeks of cover vs normal vs empirical safety stock, ABC/XYZ, lead times | At a 95% target the textbook formula avoided stock-outs in only **90.5%** of weeks; the empirical method reached **95.6%** |
 | [Supplier Performance Analytics](https://github.com/Rohithyadav18/supplier-performance-analytics) | On-time delivery, lead time and freight KPIs in **SQL** on 10,324 USAID shipment lines, with an Excel scorecard | Distribution-centre shipments **83%** on time vs **95%** direct from vendors; 3 suppliers worth $279M at 86-87% |
 | [Multi-Source Data Pipeline](https://github.com/Rohithyadav18/multi-source-marketing-analytics) | CDC pipelines (Debezium, Kafka Connect) unifying PostgreSQL and MySQL into one view | 14 tests across 3 suites |
+
+## 🏭 Planning & logistics case studies
+
+Ten end-to-end analyses on seeded synthetic data, built so every planted problem has a known answer the tests check.
+
+| Project | What it does | Result |
+|---|---|---|
+| [Supplier OTIF Bridge](https://github.com/Rohithyadav18/promisedrift) | OTIF for 35 suppliers under four definitions, with an exact bridge from the ERP headline to the first-confirmed-date number; Power BI model | ERP headline **86.0%** vs **70.9%** against the first confirmed date; gap split into early, re-promise and partial |
+| [Freight Invoice Audit](https://github.com/Rohithyadav18/rerate) | Re-rates every LTL and truckload invoice in **SQL** against the contract and fuel week in force on the ship date | All **174** planted overcharges found (**$29.9K**), none of 50 look-alikes flagged |
+| [Landed Cost & Sourcing](https://github.com/Rohithyadav18/landedcost) | **Excel** landed-cost model with live formulas: unit price, freight, duty, plus pipeline and safety stock carrying cost | **35 of 40** SKUs cheaper outside China at a 25% tariff, worth **$534K/yr**; break-even tariff solved per SKU |
+| [MRP & Shortage Pegging](https://github.com/Rohithyadav18/pegtrace) | **MRP** in SQL over a four-level BOM: nets shared parts once and pegs each shortage to the sales orders it makes late | **49** orders late, **$2.9M** of $19.4M revenue at risk; what-if on one slipped PO |
+| [Excess & Obsolete Inventory Backtest](https://github.com/Rohithyadav18/eobacktest) | Four E&O reserve policies replayed point-in-time and scored against stock unsold 12 months later; Power BI model | Forecast-based rule reserved **$69K** vs **$1.07M** realized; declining-SKU forecasts ran over **10x** sales |
+| [Spare Parts Forecasting](https://github.com/Rohithyadav18/lumpydemand) | Intermittent-demand forecasting (Croston, SBA, TSB) judged by the fill rate and stock each method produces | Demand classes matched for **97.7%** of 570 stationary parts; zero forecast exposed as **0%** fill |
+| [Forecast Value Added (S&OP)](https://github.com/Rohithyadav18/fvastairstep) | Forecast value added for each S&OP step at the frozen-horizon lag, with bootstrap intervals; **Tableau** workbook | WMAPE **24.0% → 10.3%** through planner step; sales overrides **+1.4 pts** worse |
+| [Warehouse Re-Slotting](https://github.com/Rohithyadav18/reslot) | Warehouse slotting as an exact assignment, scored by replaying held-out orders, with a move budget | Picker travel **-54.6%** on held-out weeks; **-24.3%** with only 150 moves |
+| [Cold Chain Excursion Analysis](https://github.com/Rohithyadav18/coldlane) | Cold-chain logger analysis: excursion minutes pinned to each leg, mean kinetic temperature, lot stability budgets; **Tableau** | Tarmac legs on 2 air lanes = **59%** of excursion minutes across 1,200 shipments |
+| [Cost-to-Serve Analysis](https://github.com/Rohithyadav18/costtoserve) | Activity-based cost-to-serve for 200 customers under three allocation driver sets | **12** of the top 50 accounts lose money; **19** change sign with the driver |
 
 ## 📊 GitHub stats
 
